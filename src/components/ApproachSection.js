@@ -65,43 +65,25 @@ export default function ApproachSection() {
       id="approach"
       className="relative bg-white py-20 mt-10 sm:py-28 overflow-hidden scroll-mt-20"
     >
-      {/* Full-bleed left-aligned Evolution visual blended into white canvas */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none hidden lg:flex items-center justify-start absolute inset-y-0 left-0 w-[65%] z-0"
-      >
-        <img
-          src="/evolution-timeline.jpg"
-          alt=""
-          loading="lazy"
-          className="w-full h-full object-contain object-left scale-[1.06] origin-left mix-blend-multiply opacity-100 select-none"
-        />
-      </div>
-
-      {/* Smooth edge-blended desktop white fade behind Why Choose Us text */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 z-[1] hidden lg:block"
-        style={{
-          background:
-            "linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.08) 36%, rgba(255,255,255,0.88) 49%, rgba(255,255,255,0.98) 58%), linear-gradient(180deg, rgba(255,255,255,0.75) 0%, rgba(255,255,255,0) 8%, rgba(255,255,255,0) 92%, rgba(255,255,255,0.8) 100%)",
-        }}
-      />
-
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
-          {/* Mobile / Tablet visual */}
-          <div className="lg:hidden">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          {/* Left Side: Evolution visual aligned with container / BytesEncrypt logo */}
+          <div className="lg:col-span-6 relative lg:scale-[1.08] lg:origin-left">
             <img
               src="/evolution-timeline.jpg"
-              alt="Evolution of Computers (1940s–2020s) and Evolution of Cyber Attacks (1971–2023+)"
+              alt="Evolution of Computers (1970s–2020s+) and Evolution of Cyber Attacks"
               loading="lazy"
-              className="w-full h-auto object-contain mix-blend-multiply opacity-100 select-none"
+              className="w-full h-auto object-contain object-left mix-blend-multiply opacity-100 select-none"
+            />
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-0"
+              style={{
+                background:
+                  "linear-gradient(90deg, rgba(255,255,255,0) 78%, rgba(255,255,255,0.85) 95%, rgba(255,255,255,1) 100%), linear-gradient(180deg, rgba(255,255,255,0.75) 0%, rgba(255,255,255,0) 8%, rgba(255,255,255,0) 92%, rgba(255,255,255,0.8) 100%)",
+              }}
             />
           </div>
-
-          {/* Open visual space on desktop so the left Evolution visual stays visible */}
-          <div className="hidden lg:block lg:col-span-6" aria-hidden="true" />
 
           {/* Right Side: Why Choose Us Layout + Docx Copy + 2 Hover Cards */}
           <div ref={textContentRef} className="lg:col-span-6">
